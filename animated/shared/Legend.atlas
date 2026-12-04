@@ -1,0 +1,328 @@
+
+MysterySkins_NTF_ShineEffect.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bubbles
+  rotate: false
+  xy: 1247, 1441
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+CircularLight
+  rotate: false
+  xy: 0, 1740
+  size: 297, 297
+  orig: 297, 297
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_00
+  rotate: false
+  xy: 0, 0
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_01
+  rotate: false
+  xy: 1911, 1911
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_02
+  rotate: false
+  xy: 1345, 1642
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_03
+  rotate: false
+  xy: 538, 566
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_04
+  rotate: false
+  xy: 807, 835
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_05
+  rotate: false
+  xy: 1076, 1228
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_06
+  rotate: false
+  xy: 126, 0
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_07
+  rotate: false
+  xy: 1911, 1785
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_08
+  rotate: false
+  xy: 1345, 1516
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_09
+  rotate: false
+  xy: 1471, 1642
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_10
+  rotate: false
+  xy: 538, 440
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_11
+  rotate: false
+  xy: 664, 566
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_12
+  rotate: false
+  xy: 807, 709
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_13
+  rotate: false
+  xy: 933, 835
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_14
+  rotate: false
+  xy: 1076, 1102
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_15
+  rotate: false
+  xy: 252, 0
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FA_Shine_Glass_16
+  rotate: false
+  xy: 1471, 1516
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+Frame_1
+  rotate: false
+  xy: 0, 1471
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_10
+  rotate: false
+  xy: 1373, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_11
+  rotate: false
+  xy: 0, 126
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_12
+  rotate: false
+  xy: 1642, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_13
+  rotate: false
+  xy: 269, 1471
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_14
+  rotate: false
+  xy: 269, 1202
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_15
+  rotate: false
+  xy: 269, 933
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_16
+  rotate: false
+  xy: 269, 664
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_17
+  rotate: false
+  xy: 269, 395
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_18
+  rotate: false
+  xy: 269, 126
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_19
+  rotate: false
+  xy: 538, 1499
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_2
+  rotate: false
+  xy: 297, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_20
+  rotate: false
+  xy: 538, 1230
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_21
+  rotate: false
+  xy: 807, 1499
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_22
+  rotate: false
+  xy: 538, 961
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_23
+  rotate: false
+  xy: 807, 1230
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_24
+  rotate: false
+  xy: 1076, 1499
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_25
+  rotate: false
+  xy: 538, 692
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_26
+  rotate: false
+  xy: 807, 961
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_3
+  rotate: false
+  xy: 0, 1202
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_4
+  rotate: false
+  xy: 566, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_5
+  rotate: false
+  xy: 0, 933
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_6
+  rotate: false
+  xy: 835, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_7
+  rotate: false
+  xy: 0, 664
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_8
+  rotate: false
+  xy: 1104, 1768
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+Frame_9
+  rotate: false
+  xy: 0, 395
+  size: 269, 269
+  orig: 269, 269
+  offset: 0, 0
+  index: -1
+ShineGlow
+  rotate: false
+  xy: 1076, 1354
+  size: 171, 145
+  orig: 171, 145
+  offset: 0, 0
+  index: -1
